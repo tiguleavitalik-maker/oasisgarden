@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oasis Garden — кафе и бронирование столиков</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <p class="logo">Oasis Garden</p>
+        <a href="#booking" class="btn btn-outline">Забронировать столик</a>
+      </nav>
+
+      <div class="hero-content">
+        <p class="tag">Уютное городское кафе</p>
+        <h1>Oasis Garden</h1>
+        <p class="subtitle">
+          Свежая кухня, ароматный кофе и атмосферный интерьер в оттенках природы.
+        </p>
+        <a href="#menu" class="btn">Смотреть меню</a>
+      </div>
+    </header>
+
+    <main>
+      <section id="menu" class="card-grid">
+        <article class="card">
+          <h2>Завтраки</h2>
+          <p>Сырники с цитрусовым кремом, тосты с авокадо и фермерские омлеты.</p>
+        </article>
+        <article class="card">
+          <h2>Основные блюда</h2>
+          <p>Паста с травами, стейки из лосося и сезонные овощи на гриле.</p>
+        </article>
+        <article class="card">
+          <h2>Напитки</h2>
+          <p>Спешелти-кофе, матча-латте, домашние лимонады и авторские чаи.</p>
+        </article>
+      </section>
+
+      <section id="booking" class="booking">
+        <div class="booking-intro">
+          <h2>Бронирование столика</h2>
+          <p>
+            Выберите дату, время и количество гостей — мы подготовим для вас лучший
+            столик.
+          </p>
+        </div>
+
+        <form id="bookingForm" class="booking-form" novalidate>
+          <label>
+            Имя
+            <input type="text" name="name" placeholder="Ваше имя" required minlength="2" />
+          </label>
+
+          <label>
+            Телефон
+            <input
+              type="tel"
+              name="phone"
+              placeholder="+7 (___) ___-__-__"
+              required
+              pattern="[0-9+()\-\s]{10,}"
+            />
+          </label>
+
+          <label>
+            Дата
+            <input type="date" name="date" required />
+          </label>
+
+          <label>
+            Время
+            <input type="time" name="time" required />
+          </label>
+
+          <label>
+            Гостей
+            <input type="number" name="guests" min="1" max="12" value="2" required />
+          </label>
+
+          <label class="full-width">
+            Пожелания
+            <textarea
+              name="note"
+              rows="3"
+              placeholder="Например: столик у окна или детский стул"
+            ></textarea>
+          </label>
+
+          <button type="submit" class="btn">Забронировать</button>
+          <p id="formMessage" class="form-message" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Oasis Garden • Ежедневно 08:00–23:00 • ул. Зеленая, 15</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
