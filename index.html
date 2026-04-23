@@ -1,108 +1,383 @@
 <!doctype html>
-<html lang="ru">
+<html lang="ro">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Oasis Garden — кафе и бронирование столиков</title>
+    <meta
+      name="description"
+      content="Oasis Garden Oradea - cafenea cu brunch, cafea de specialitate, terasa si o atmosfera calda pentru fiecare moment al zilei."
+    />
+    <title>Oasis Garden Oradea | Cafenea, brunch si terasa</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:opsz,wght@9..144,700;9..144,800;9..144,900&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="hero">
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="side-label side-label-left">oasis garden</div>
+    <div class="side-label side-label-right">oradea • brunch • coffee • terasa</div>
+
+    <header class="hero" id="top">
       <nav class="nav">
-        <p class="logo">Oasis Garden</p>
-        <a href="#booking" class="btn btn-outline">Забронировать столик</a>
+        <a class="brand" href="#top" aria-label="Oasis Garden">
+          <img src="assets/oasis-garden-logo.svg" alt="Oasis Garden" class="brand-logo" />
+          <span class="brand-meta">
+            <strong>Oasis Garden</strong>
+            <small>Oradea</small>
+          </span>
+        </a>
+
+        <div class="nav-actions">
+          <a href="#rezervare" class="btn btn-small nav-reserve">Rezerva</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menuToggle"
+            aria-expanded="false"
+            aria-controls="siteMenu"
+            aria-label="Deschide meniul site-ului"
+          >
+            <span class="menu-toggle-badge">Meniu</span>
+            <span class="menu-toggle-icon" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </span>
+          </button>
+        </div>
       </nav>
 
-      <div class="hero-content">
-        <p class="tag">Уютное городское кафе</p>
-        <h1>Oasis Garden</h1>
-        <p class="subtitle">
-          Свежая кухня, ароматный кофе и атмосферный интерьер в оттенках природы.
-        </p>
-        <a href="#menu" class="btn">Смотреть меню</a>
+      <div class="menu-drawer" id="siteMenu" hidden>
+        <div class="menu-drawer-shell">
+          <div class="menu-drawer-top">
+            <p class="menu-drawer-kicker">Exploreaza Oasis Garden</p>
+            <button type="button" class="menu-close" id="menuClose" aria-label="Inchide meniul">Inchide</button>
+          </div>
+
+          <div class="menu-drawer-grid">
+            <div class="menu-drawer-copy">
+              <p class="script">alege directia</p>
+              <h2>Deschide meniul si intra rapid in atmosfera, galerie sau rezervare.</h2>
+            </div>
+
+            <div class="menu-drawer-links">
+              <a href="#concept" class="drawer-link">Concept</a>
+              <a href="#galerie" class="drawer-link">Galerie</a>
+              <a href="#menu" class="drawer-link">Meniu</a>
+              <a href="#rezervare" class="drawer-link drawer-link-accent">Rezervare</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow">Cafea buna, brunch luminos si o terasa in care vrei sa ramai.</p>
+          <h1>Bine ai venit in oaza ta urbana din Oradea.</h1>
+          <p class="hero-text">
+            La Oasis Garden gasesti un loc gandit pentru dimineti lente, intalniri frumoase si
+            seri cu atmosfera. Vii pentru gust, ramai pentru starea pe care o simti din primul pas.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#menu" class="btn">Descopera meniul</a>
+            <a href="#rezervare" class="btn btn-ghost">Rezerva o masa</a>
+          </div>
+
+          <div class="hero-tags">
+            <span>brunch zilnic</span>
+            <span>coffee bar</span>
+            <span>deserturi artizanale</span>
+            <span>terasa de seara</span>
+          </div>
+        </div>
+
+        <aside class="hero-card tilt-card" data-reveal>
+          <p class="script">azi la Oasis</p>
+          <h2>Un loc pentru mese care arata bine, se simt bine si se tin minte.</h2>
+          <ul class="hero-points">
+            <li>preparate fresh cu plating elegant</li>
+            <li>bauturi reci, cafea de specialitate si cocktailuri botanice</li>
+            <li>un decor cald, cu lumina moale si vibe de gradina urbana</li>
+          </ul>
+        </aside>
       </div>
     </header>
 
     <main>
-      <section id="menu" class="card-grid">
-        <article class="card">
-          <h2>Завтраки</h2>
-          <p>Сырники с цитрусовым кремом, тосты с авокадо и фермерские омлеты.</p>
+      <section class="manifesto" id="concept">
+        <div class="manifesto-panel tilt-card" data-reveal>
+          <p class="script">Pentru tine</p>
+          <h2>Fie ca vii pentru brunch, cafea sau o seara relaxata, aici gasesti ritmul potrivit.</h2>
+        </div>
+
+        <div class="manifesto-copy" data-reveal>
+          <p>
+            Oasis Garden este gandit ca un refugiu urban: destul de spectaculos cat sa te inspire,
+            dar suficient de cald cat sa te faca sa te simti imediat in largul tau.
+          </p>
+          <p>
+            Totul este construit pentru experienta oaspetilor: texturi naturale, contraste elegante,
+            imagini mari, miscare subtila si un ton care te invita sa intri, sa ramai si sa revii.
+          </p>
+        </div>
+      </section>
+
+      <section class="statement tilt-card" data-reveal>
+        <p class="statement-script">momente care curg firesc</p>
+        <h2>Brunch, cafea, desert si terasa - toate intr-un singur loc cu personalitate.</h2>
+      </section>
+
+      <section class="photo-story" id="galerie">
+        <article class="photo-card photo-card-large tilt-card" data-reveal>
+          <div class="photo-frame">
+            <img
+              src="https://picsum.photos/seed/oasis-terrace/1200/900"
+              alt="Placeholder pentru fotografia reala a terasei Oasis Garden"
+            />
+          </div>
+          <div class="photo-copy">
+            <p class="script">terasa</p>
+            <h2>Lumina buna, verdeata si mese la care timpul se prelungeste natural.</h2>
+            <p>
+              Fotografie placeholder pentru viitoarele imagini reale ale cafenelei. Structura si
+              proportiile sunt deja pregatite pentru inlocuire rapida.
+            </p>
+          </div>
         </article>
-        <article class="card">
-          <h2>Основные блюда</h2>
-          <p>Паста с травами, стейки из лосося и сезонные овощи на гриле.</p>
+
+        <div class="photo-stack">
+          <article class="photo-card tilt-card" data-reveal>
+            <div class="photo-frame">
+              <img
+                src="https://picsum.photos/seed/oasis-brunch/900/900"
+                alt="Placeholder pentru fotografia reala a preparatelor Oasis Garden"
+              />
+            </div>
+            <div class="photo-copy">
+              <p class="script">brunch</p>
+              <h3>Farfurii care deschid pofta din prima clipa.</h3>
+            </div>
+          </article>
+
+          <article class="photo-card tilt-card" data-reveal>
+            <div class="photo-frame">
+              <img
+                src="https://picsum.photos/seed/oasis-coffee/900/900"
+                alt="Placeholder pentru fotografia reala a bauturilor Oasis Garden"
+              />
+            </div>
+            <div class="photo-copy">
+              <p class="script">coffee bar</p>
+              <h3>Bauturi pregatite pentru pauze lente si seri lungi.</h3>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="experience-grid">
+        <article class="experience-card experience-card-warm tilt-card" data-reveal>
+          <p class="script">mancare</p>
+          <h2>Gust care ramane.</h2>
+          <p>
+            De la toasturi cu burrata si oua posate pana la boluri fresh si deserturi fine, fiecare
+            preparat este gandit sa fie echilibrat, fotogenic si memorabil.
+          </p>
         </article>
-        <article class="card">
-          <h2>Напитки</h2>
-          <p>Спешелти-кофе, матча-латте, домашние лимонады и авторские чаи.</p>
+
+        <article class="experience-card experience-card-light tilt-card" data-reveal>
+          <p class="script">atmosfera</p>
+          <h2>Stare care te tine.</h2>
+          <p>
+            Muzica, lumina, plantele si textura spatiului transforma fiecare vizita intr-o experienta
+            relaxata, potrivita atat pentru dimineti, cat si pentru seri in oras.
+          </p>
         </article>
       </section>
 
-      <section id="booking" class="booking">
-        <div class="booking-intro">
-          <h2>Бронирование столика</h2>
+      <section class="feature-strip">
+        <div class="feature-chip">brunch de weekend</div>
+        <div class="feature-chip">specialty coffee</div>
+        <div class="feature-chip">limonade si mocktailuri</div>
+        <div class="feature-chip">terasa cu vibe de gradina</div>
+        <div class="feature-chip">deserturi artizanale</div>
+      </section>
+
+      <section class="menu-section" id="menu">
+        <div class="section-heading" data-reveal>
+          <p class="script">Meniu</p>
+          <h2>Alege ce se potriveste momentului tau la Oasis Garden.</h2>
+        </div>
+
+        <div class="menu-category-grid">
+          <article class="menu-panel tilt-card" data-reveal>
+            <div class="menu-panel-head">
+              <span class="menu-index">01</span>
+              <h3>Mic dejun & brunch</h3>
+            </div>
+            <ul class="menu-list">
+              <li><span>Toast cu avocado si ou posat</span><strong>36 lei</strong></li>
+              <li><span>Croissant cu somon si crema de branza</span><strong>39 lei</strong></li>
+              <li><span>Bol grecesc cu halloumi si verdeturi</span><strong>34 lei</strong></li>
+              <li><span>Omleta Oasis cu ciuperci si parmezan</span><strong>32 lei</strong></li>
+            </ul>
+          </article>
+
+          <article class="menu-panel tilt-card" data-reveal>
+            <div class="menu-panel-head">
+              <span class="menu-index">02</span>
+              <h3>Feluri principale</h3>
+            </div>
+            <ul class="menu-list">
+              <li><span>Paste cremoase cu burrata si rosii confiate</span><strong>46 lei</strong></li>
+              <li><span>Piept de pui cu piure fin si sos verde</span><strong>49 lei</strong></li>
+              <li><span>Somon cu legume coapte si dressing de citrice</span><strong>58 lei</strong></li>
+              <li><span>Burger Oasis cu cartofi aurii</span><strong>45 lei</strong></li>
+            </ul>
+          </article>
+
+          <article class="menu-panel tilt-card" data-reveal>
+            <div class="menu-panel-head">
+              <span class="menu-index">03</span>
+              <h3>Cafea & bauturi</h3>
+            </div>
+            <ul class="menu-list">
+              <li><span>Espresso / Americano</span><strong>12 / 14 lei</strong></li>
+              <li><span>Flat white / Cappuccino</span><strong>17 / 16 lei</strong></li>
+              <li><span>Matcha latte cu vanilie</span><strong>20 lei</strong></li>
+              <li><span>Espresso tonic cu grapefruit</span><strong>21 lei</strong></li>
+            </ul>
+          </article>
+
+          <article class="menu-panel tilt-card" data-reveal>
+            <div class="menu-panel-head">
+              <span class="menu-index">04</span>
+              <h3>Dulce & cocktailuri</h3>
+            </div>
+            <ul class="menu-list">
+              <li><span>Cheesecake cu lamaie si fructe</span><strong>24 lei</strong></li>
+              <li><span>Pavlova cu crema fina si capsuni</span><strong>26 lei</strong></li>
+              <li><span>Garden Spritz</span><strong>28 lei</strong></li>
+              <li><span>Mocktail cu busuioc, lime si soc</span><strong>24 lei</strong></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="atmosphere">
+        <div class="atmosphere-copy tilt-card" data-reveal>
+          <p class="script">vibe de seara</p>
+          <h2>Te asezi pentru o cafea si poti ramane cu usurinta pana la ultimul pahar.</h2>
           <p>
-            Выберите дату, время и количество гостей — мы подготовим для вас лучший
-            столик.
+            Dupa-amiaza aduce lumina calda si bauturi reci, iar seara transforma spatiul intr-un loc
+            potrivit pentru intalniri, aniversari mici si seri fara graba.
           </p>
         </div>
 
-        <form id="bookingForm" class="booking-form" novalidate>
+        <div class="stats-panel tilt-card" data-reveal>
+          <div class="stat">
+            <strong>Terasa</strong>
+            <span>gandita pentru aer, lumina si conversatii lungi</span>
+          </div>
+          <div class="stat">
+            <strong>Brunch</strong>
+            <span>preparate care arata elegant si se simt echilibrat</span>
+          </div>
+          <div class="stat">
+            <strong>Signature drinks</strong>
+            <span>bauturi facute pentru starea locului, nu doar pentru meniu</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="reservation" id="rezervare">
+        <div class="reservation-copy tilt-card" data-reveal>
+          <p class="script">rezervare</p>
+          <h2>Rezerva masa ta si lasa-ne sa pregatim atmosfera potrivita pentru vizita ta.</h2>
+          <p>
+            Completeaza detaliile si iti pastram locul pregatit. Formularul functioneaza ca demo si
+            salveaza rezervarea local, fiind gata pentru integrare ulterioara cu WhatsApp sau email.
+          </p>
+        </div>
+
+        <form id="bookingForm" class="booking-form tilt-card" novalidate data-reveal>
           <label>
-            Имя
-            <input type="text" name="name" placeholder="Ваше имя" required minlength="2" />
+            Nume
+            <input type="text" name="name" placeholder="Cum te numesti?" required minlength="2" />
           </label>
 
           <label>
-            Телефон
+            Telefon
             <input
               type="tel"
               name="phone"
-              placeholder="+7 (___) ___-__-__"
+              placeholder="07xx xxx xxx"
               required
-              pattern="[0-9+()\-\s]{10,}"
+              pattern="[0-9+()\\-\\s]{10,}"
             />
           </label>
 
           <label>
-            Дата
+            Data
             <input type="date" name="date" required />
           </label>
 
           <label>
-            Время
+            Ora
             <input type="time" name="time" required />
           </label>
 
           <label>
-            Гостей
+            Persoane
             <input type="number" name="guests" min="1" max="12" value="2" required />
           </label>
 
           <label class="full-width">
-            Пожелания
+            Detalii
             <textarea
               name="note"
-              rows="3"
-              placeholder="Например: столик у окна или детский стул"
+              rows="4"
+              placeholder="Exemplu: masa pe terasa, aniversare, preferinte speciale"
             ></textarea>
           </label>
 
-          <button type="submit" class="btn">Забронировать</button>
+          <button type="submit" class="btn">Trimite rezervarea</button>
           <p id="formMessage" class="form-message" aria-live="polite"></p>
         </form>
+      </section>
+
+      <section class="visit-strip tilt-card" data-reveal>
+        <div class="visit-strip-copy">
+          <p class="script">te asteptam</p>
+          <h2>Planifica o vizita, salveaza locul preferat si lasa-ne restul atmosferei.</h2>
+        </div>
+
+        <div class="visit-strip-meta">
+          <div class="visit-item">
+            <span>Program</span>
+            <strong>Luni - Duminica<br />08:00 - 23:00</strong>
+          </div>
+          <div class="visit-item">
+            <span>Locatie</span>
+            <strong>Oradea<br />zona centrala / terasa urbana</strong>
+          </div>
+          <div class="visit-item">
+            <span>Rezervari</span>
+            <strong>@oasisgarden.oradea<br />telefon si WhatsApp</strong>
+          </div>
+        </div>
       </section>
     </main>
 
     <footer class="footer">
-      <p>Oasis Garden • Ежедневно 08:00–23:00 • ул. Зеленая, 15</p>
+      <img src="assets/oasis-garden-logo.svg" alt="Oasis Garden" class="footer-logo" />
+      <p>Oasis Garden • Oradea • brunch, cafea, terasa si seri cu atmosfera</p>
+      <p class="footer-note">Fotografiile actuale sunt placeholders si pot fi inlocuite usor cu imagini reale ale cafenelei.</p>
+      <small>&copy; <span id="year"></span> Oasis Garden</small>
     </footer>
 
     <script src="script.js"></script>
