@@ -1019,7 +1019,9 @@ textarea {
   }
 
   .nav {
-    align-items: center;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
   }
 
   .hero {
@@ -1046,6 +1048,21 @@ textarea {
 
   .cursor-glow {
     display: none;
+  }
+
+  .brand {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .brand-meta {
+    min-width: 0;
+  }
+
+  .brand-meta strong,
+  .brand-meta small {
+    display: block;
+    max-width: 100%;
   }
 
   .nav-actions {
@@ -1100,13 +1117,9 @@ textarea {
 }
 
 @media (max-width: 560px) {
-  .nav {
-    align-items: stretch;
-    gap: 12px;
-  }
-
   .brand {
     align-items: center;
+    gap: 12px;
   }
 
   .brand-logo {
@@ -1114,8 +1127,18 @@ textarea {
     height: 62px;
   }
 
+  .brand-meta {
+    flex: 1;
+  }
+
   .brand-meta strong {
     font-size: 1.02rem;
+    line-height: 1.05;
+  }
+
+  .brand-meta small {
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
   }
 
   .btn,
